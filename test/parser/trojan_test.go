@@ -71,7 +71,7 @@ func TestTrojan_Basic_WithReality(t *testing.T) {
 				PublicKey: "publickey123",
 				ShortID:   "shortid123",
 			},
-			Fingerprint: "chrome",
+			ClientFingerprint: "chrome",
 		},
 	}
 
