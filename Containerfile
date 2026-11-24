@@ -7,7 +7,7 @@ ARG version
 ENV VITE_APP_VERSION=${version}
 RUN npm run build
 
-FROM golang:1.25 AS builder
+FROM golang:1.27.3 AS builder
 WORKDIR /app
 COPY . .
 COPY --from=frontend_builder /app/server/frontend/dist /app/server/frontend/dist
