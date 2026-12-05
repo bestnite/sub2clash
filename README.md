@@ -146,6 +146,12 @@ so the browser resolves relative assets inside the subpath.
 - [Clash](./templates/template_clash.yaml)
 - [Clash.Meta](./templates/template_meta.yaml)
 
+## 社区项目
+
+以下项目由社区独立维护，不属于本仓库，功能与实现可能与本项目存在差异：
+
+- [sub2clash-cf](https://github.com/FactrueSolin/sub2clash-cf)：Cloudflare Workers 实现（TypeScript 重写），短链存于 D1，订阅缓存使用 Cache API，以静态资源形式托管前端，适合无服务器部署。[演示](https://clash.sereniblue.com/)
+
 ## 开发
 
 ### 添加新协议支持
